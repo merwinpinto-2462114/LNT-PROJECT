@@ -1,0 +1,119 @@
+/* 🌟 Product List Page Styling */
+
+:host {
+  display: block;
+  padding: 20px;
+}
+
+/* Title */
+h2 {
+  color: white;
+  text-align: center;
+  margin-bottom: 10px;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+/* Product grid */
+.product-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+/* 🟦 Product Card */
+.product-card {
+  background: white;
+  border-radius: 12px;
+  padding: 16px;
+  width: 260px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.25);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+}
+
+/* Hover animation */
+.product-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+}
+
+/* Product name */
+.product-card h3 {
+  color: #1976d2;
+  margin-bottom: 8px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* Description */
+.product-card p {
+  color: #333;
+  font-size: 14px;
+  margin: 4px 0;
+}
+
+/* Highlight important text */
+.product-card p b {
+  color: #ff9800;
+  font-size: 15px;
+}
+
+/* 🟠 Add to Cart Button */
+.product-card button {
+  margin-top: 12px;
+  width: 100%;
+  background-color: #ff9800;
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: bold;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+/* Hover effect */
+.product-card button:hover {
+  background-color: #fb8c00;
+  transform: scale(1.05);
+}
+
+/* Disabled (Out of Stock) */
+.product-card button:disabled {
+  background-color: #b0b0b0;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Responsive – Mobile friendly */
+@media (max-width: 768px) {
+  .product-card {
+    width: 90%;
+  }
+}
+
+
+.image-container {
+  width: 100%;
+  height: 200px;
+  background-color: #f5f5f5;
+  border-radius: 10px;
+  margin-bottom: 12px;
+
+  display: flex;
+  align-items: center;       /* vertical center */
+  justify-content: center;   /* horizontal center */
+
+  box-shadow: inset 0 0 5px rgba(0,0,0,0.1);
+}
+
+.product-image {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  border-radius: 8px;
+}
+

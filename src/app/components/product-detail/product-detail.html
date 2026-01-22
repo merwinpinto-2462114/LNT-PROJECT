@@ -1,0 +1,52 @@
+<div *ngIf="product; else loading" class="product-detail-container">
+
+  <div class="image-section">
+    <img
+      src="assets/{{ product.image }}"
+      alt="{{ product.name }}"
+      class="product-image"
+    />
+  </div>
+
+  <div class="info-section">
+    <h1>{{ product.name }}</h1>
+
+    <p class="category">
+      Category: <b>{{ product.category }}</b>
+    </p>
+
+    <p class="description">
+      {{ product.description }}
+    </p>
+
+    <p class="price">
+      Price: <span>₹{{ product.price }}</span>
+    </p>
+
+    <p class="stock"
+       [class.out]="product.stock === 0">
+      Stock:
+      {{ product.stock > 0 ? product.stock + ' available' : 'Out of stock' }}
+    </p>
+
+    <button
+      mat-raised-button
+      color="primary"
+      (click)="addToCart()"
+      [disabled]="product.stock === 0">
+      Add to Cart 🛒
+    </button>
+
+    <button
+      mat-button
+      color="accent"
+      routerLink="">
+      ← Back to Products
+    </button>
+  </div>
+
+</div>
+
+<ng-template #loading>
+  <p>Loading product details...</p>
+</ng-template>

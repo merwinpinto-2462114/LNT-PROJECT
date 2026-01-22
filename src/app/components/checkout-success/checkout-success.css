@@ -1,0 +1,26 @@
+.dialog-container {
+  text-align: center;
+  padding: 30px;
+  width: 300px;
+}
+
+.icon {
+  font-size: 60px;
+  margin-bottom: 15px;
+}
+
+h2 {
+  color: #4caf50;
+  margin-bottom: 10px;
+}
+
+p {
+  color: #444;
+  font-size: 15px;
+  margin-bottom: 20px;
+}
+
+button {
+  padding: 10px 20px;
+  font-weight: bold;
+}

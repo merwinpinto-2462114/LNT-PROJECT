@@ -1,0 +1,21 @@
+<mat-toolbar color="primary" class="navbar">
+
+  <div class="logo-container" routerLink="">
+    <img src="assets/rushbasket-logo.png" class="logo">
+    <span class="brand-name">RushBasket</span>
+  </div>
+
+  <span class="spacer"></span>
+
+  <button mat-button routerLink="">
+    Home
+  </button>
+
+  <button mat-button routerLink="/cart"
+          [matBadge]="cartCount"
+          matBadgeColor="warn"
+          matBadgeOverlap="false">
+    Cart 🛒
+  </button>
+
+</mat-toolbar>
